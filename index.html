@@ -306,12 +306,25 @@ function show(){
 }
 window.addEventListener('hashchange',function(){
   show();
-  if(window.goatcounter && window.goatcounter.count){
-    window.goatcounter.count({path: '/' + (location.hash || '#home')});
+  if(window._statcounter && window._statcounter.record_pageview){
+    window._statcounter.record_pageview();
   }
 });
 show();
 </script>
-<script data-goatcounter="https://subhdugar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- Default Statcounter code for Academic website
+https://subhasishd.github.io/#home -->
+<script type="text/javascript">
+var sc_project=13369385;
+var sc_invisible=1;
+var sc_security="c7aa15e5";
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/13369385/0/c7aa15e5/1/" alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 </body>
 </html>
