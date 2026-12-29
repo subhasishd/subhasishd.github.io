@@ -55,6 +55,9 @@ main ul.refs li{margin:.55em 0}
 .req{color:#c0392b;font-weight:600}
 
 /* general readings */
+.poem{margin:0 0 1.6em;padding:.2em 0 .2em 1em;border-left:3px solid var(--border);font-style:italic;line-height:1.7}
+.poem-by{display:block;margin-top:.5em;font-style:normal;color:var(--muted);font-size:.95em}
+.poem-by::before{content:"\2014\00a0"}
 .book{display:flex;gap:1.2em;padding:1.1em 0;border-bottom:1px solid var(--rule)}
 .book:last-child{border-bottom:none}
 .bk-cover{flex:0 0 90px;width:90px;height:135px;position:relative;background:#f2f3f3;border-radius:2px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -311,10 +314,16 @@ footer div{max-width:1280px;margin:0 auto;padding:1.5em}
 
   <section class="page" id="page-readings">
     <h1>General Readings</h1>
+    <p>Here are a few lines from a poem, written by a Peruvian poet, that I recall from time to time:</p>
+    <blockquote class="poem">Everything will go &mdash; the afternoon, the sun, life:<br>
+      evil, which cannot be undone, will prevail.<br>
+      Only you will stay, inseparable<br>
+      sister of the twilight of my life.
+      <span class="poem-by">Alberto Valdivia</span></blockquote>
     <p>These are books outside economics that I have read or am currently reading since September 2026.</p>
     <h2>Reading now</h2>
     <div class="book">
-      <div class="bk-cover"><img src="https://covers.openlibrary.org/b/isbn/9780593803592-M.jpg?default=false" alt="Cover of Belonging: A Journey of Love" loading="lazy" onerror="this.parentNode.classList.add('nocover');this.remove();"><span class="bk-ph">Belonging: A Journey of Love</span></div>
+      <div class="bk-cover"><img src="cover-belonging.jpg" alt="Cover of Belonging: A Journey of Love" loading="lazy" onerror="this.parentNode.classList.add('nocover');this.remove();"><span class="bk-ph">Belonging: A Journey of Love</span></div>
       <div class="bk-info">
         <span class="bk-title">Belonging: A Journey of Love</span>
         <span class="bk-meta">Sonia Gandhi, 2026</span>
